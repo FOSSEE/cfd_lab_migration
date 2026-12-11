@@ -3,7 +3,7 @@ function lab_migration_experiments_list($form, &$form_state)
   {
     $options_first = _list_of_labs();
     $options_two = _ajax_get_experiments_list();
-    $select_two = isset($form_state['values']['lab_experiment_list']) ? $form_state['values']['lab_experiment_list'] : key($options_two);
+    // $select_two = isset($form_state['values']['lab_experiment_list']) ? $form_state['values']['lab_experiment_list'] : key($options_two);
     $url_lab_id = (int) arg(2);
     if (!$url_lab_id)
       {
