@@ -91,7 +91,7 @@ function generate_lm_pdf()
 						$pdf->Cell(320, 10,'of the '. $data3->semester_details. ' semester' . ' for ' . $data3->department. ' students', '0', '1', 'C');
 						$pdf->Ln(0);
 						$pdf->SetTextColor(0, 0, 0);
-						$pdf->Cell(320, 10, 'to an OpenFOAM lab only.', '0', '1', 'C');
+						$pdf->Cell(320, 10, 'to an OpenFOAM only lab.', '0', '1', 'C');
 						$pdf->Ln(0);
 						//$proposal_get_id=0;
 						$UniqueString = "";
