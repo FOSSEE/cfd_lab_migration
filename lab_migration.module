@@ -1004,12 +1004,12 @@ function lab_migration_certificate_form($form, $form_state)
       );
       $form['institute_name'] = array(
               '#type' => 'textfield',
-              '#title' => t('college / institute name'),
+              '#title' => t('college / Institute name'),
               '#required' => TRUE
       );
       $form['institute_address'] = array(
               '#type' => 'textfield',
-              '#title' => t('college / institute address'),
+              '#title' => t('college / Institute address'),
               '#required' => TRUE
       );
       $form['lab_name'] = array(
